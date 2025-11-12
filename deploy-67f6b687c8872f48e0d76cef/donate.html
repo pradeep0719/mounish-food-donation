@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Donate Food</title>
+  <link rel="stylesheet" href="style6.css">
+</head>
+<body>
+  <div class="overlay"></div>
+
+  <header>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="view_donations.html">View Donations</a>
+      <a href="view_requests.html">View Requests</a>
+      <a href="donate.html">Donate</a>
+      <a href="request.html">Request</a>
+      <a href="profile.html" class="auth-button"></a>
+    </nav>
+  </header>
+
+  <main>
+    <h1 class="fade-slide">Donate Food</h1>
+    <div id="message" class="message-box"></div>
+    <form id="donate-form" class="form-card fade-slide">
+      <input type="text" id="food_type" placeholder="Food Type" required>
+      <input type="text" id="quantity" placeholder="Quantity (e.g., 5 kg, 10 boxes)" required>
+      <input type="text" id="location" placeholder="Location (Address or Neighborhood)" required>
+      <input type="date" id="expiry_date" placeholder="Expiry Date">
+      <input type="text" id="contact_info" placeholder="Contact Info (Phone/Email)" required>
+      <button type="submit" class="btn-primary">Donate Food</button>
+    </form>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+  <script src="app.js"></script>
+  <script>
+    requireAuth();
+    updateNav();
+    document.getElementById('donate-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      postDonation();
+    });
+  </script>
+</body>
+</html>

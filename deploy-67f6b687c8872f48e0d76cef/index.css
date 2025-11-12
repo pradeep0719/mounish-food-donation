@@ -1,0 +1,221 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+  }
+  
+  /* Background Video */
+  .video-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    opacity: 0.8;
+  }
+  
+  /* Particle Canvas */
+  #tsparticles {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+  }
+  
+  /* Navbar */
+  nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    background: transparent;
+    padding: 15px 0;
+    box-shadow: none;
+    justify-items: space-between;
+    gap: 10px;
+  }
+  
+  nav a {
+    color: rgb(14, 13, 13);
+    text-decoration: none;
+    margin: 10px 15px;
+    font-weight: 600;
+    font-size: 16px;
+    transition: all 0.3s ease;
+  }
+  
+  nav a:hover {
+    transform: translateY(-3px);
+    color: #ffdd57;
+  }
+  
+  /* Main Box */
+  .main-box {
+    background-color: rgba(255, 255, 255, 0.97);
+    width: 90%;
+    max-width: 420px;
+    margin: 100px auto;
+    padding: 40px 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+    text-align: center;
+  }
+  
+  .main-box h1 {
+    color: #d93416;
+    font-size: 28px;
+    margin-bottom: 10px;
+  }
+  
+  .main-box .subtitle {
+    font-size: 15px;
+    margin-bottom: 30px;
+    color: #555;
+  }
+  
+  /* Square Buttons (Increased Size + Animation) */
+  .square-btn {
+    display: block;
+    width: 100%;
+    padding: 18px 0; /* Increased padding */
+    margin-bottom: 18px;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 18px; /* Increased font size */
+    text-decoration: none;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    animation: popIn 0.6s ease both;
+  }
+  
+  .square-btn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+  }
+  
+  .btn-primary {
+    background: linear-gradient(to right, #43cea2, #185a9d);
+    color: #fff;
+  }
+  
+  .btn-primary:hover {
+    background: linear-gradient(to right, #32a88a, #14487a);
+  }
+  
+  .btn-secondary {
+    background: linear-gradient(to right, #f7971e, #ffd200);
+    color: #000;
+  }
+  
+  .btn-secondary:hover {
+    background: linear-gradient(to right, #e0860d, #e6c300);
+  }
+  
+  .btn-tertiary {
+    background: linear-gradient(to right, #ff416c, #ff4b2b);
+    color: #fff;
+  }
+  
+  .btn-tertiary:hover {
+    background: linear-gradient(to right, #e63657, #e03c20);
+  }
+  
+  /* Button Entrance Animation */
+  @keyframes popIn {
+    0% {
+      opacity: 0;
+      transform: scale(0.9) translateY(10px);
+    }
+    100% {
+      opacity: 1;
+      transform: scale(1) translateY(0);
+    }
+  }
+/* Bigger & Animated Square Buttons */
+.square-btn {
+    display: block;
+    width: 100%;
+    padding: 20px 0; /* Increased size */
+    margin-bottom: 20px;
+    border-radius: 16px;
+    font-weight: bold;
+    font-size: 20px; /* Increased font size */
+    text-decoration: none;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+    color: #fff;
+    background-size: 200% 200%;
+    animation: gradientMove 6s ease infinite;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+  }
+  
+  .square-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  }
+  
+  /* Button Color Variants with Background Gradient */
+  .btn-primary {
+    background: linear-gradient(270deg, #43cea2, #185a9d, #43cea2);
+  }
+  
+  .btn-secondary {
+    background: linear-gradient(270deg, #f7971e, #ffd200, #f7971e);
+    color: #000;
+  }
+  
+  .btn-tertiary {
+    background: linear-gradient(270deg, #ff416c, #ff4b2b, #ff416c);
+  }
+  
+  /* Background Animation */
+  @keyframes gradientMove {
+    0% {
+      background-position: 0% 50%;
+    }
+    50% {
+      background-position: 150% 50%;
+    }
+    100% {
+      background-position: 100% 50%;
+    }
+  }
+  nav a {
+    padding: 12px 26px;
+    background: linear-gradient(135deg, #2b2b2b, #1f1f1f);
+    border-radius: 30px;
+    font-weight: 600;
+    font-size: 18px;
+    text-decoration: none;
+    color: #fff;
+    transition: all 0.4s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    animation: darkPulse 2.5s infinite;
+  }
+  
+  nav a:hover {
+    transform: scale(1.08);
+    background: linear-gradient(135deg, #3a3a3a, #222);
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.15), 0 0 10px rgba(0, 0, 0, 0.8);
+    color: #f0f0f0;
+  }
+  
+  /* Button Pulse Animation */
+  @keyframes darkPulse {
+    0% {
+      transform: scale(1);
+      box-shadow: 0 0 0 rgba(255, 255, 255, 0.05);
+    }
+    70% {
+      transform: scale(1.05);
+      box-shadow: 0 0 10px rgba(255, 255, 255, 0.07);
+    }
+    100% {
+      transform: scale(1);
+      box-shadow: 0 0 0 rgba(255, 255, 255, 0.05);
+    }
+  }
+  

@@ -1,0 +1,145 @@
+/* General Reset and Styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #111827;
+    overflow-x: hidden;
+  }
+  
+  /* Background for view-donations page */
+  body.view-donations-page {
+    position: relative;
+    min-height: 100vh;
+  }
+  
+  body.view-donations-page::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-image: url('https://media.istockphoto.com/id/472165353/photo/little-girl-holding-bowl-at-soup-kitchen-or-food-bank.jpg?s=612x612&w=0&k=20&c=_25T4X2NL96SQmkZemBPSPo0n5azVrWOARl4JxuxeuU=');
+    background-size: cover;
+    background-position: center;
+    filter: brightness(0.45);
+    z-index: -1;
+  }
+  
+  /* Header and Nav */
+  header {
+    background-color: rgba(31, 41, 55, 0.85);
+    padding: 1rem 2rem;
+  }
+  
+  nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 80px;
+  }
+  
+  nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: color 0.3s ease, background-color 0.3s ease;
+    padding: 0.4rem 0.8rem;
+    border-radius: 6px;
+  }
+  
+  nav a:hover,
+  nav a.active {
+    background-color: #ed0505;
+    color: #fff;
+  }
+  
+  /* Remove underline globally */
+  a {
+    text-decoration: none;
+  }
+  
+  /* Page Title */
+  main h1 {
+    text-align: center;
+    color: #ffffff;
+    margin-top: 2rem;
+    font-size: 2.3rem;
+  }
+  
+  /* Filter Controls */
+  .filter-controls {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin: 1.8rem auto;
+    max-width: 800px;
+  }
+  
+  .search-input,
+  .filter-select {
+    padding: 0.6rem 1rem;
+    border: 1px solid #d1d5db;
+    border-radius: 10px;
+    font-size: 1rem;
+    outline: none;
+  }
+  
+  /* Donation Cards Layout */
+  .card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.5rem;
+    padding: 2rem;
+    max-width: 1200px;
+    margin: auto;
+  }
+  
+  /* Donation Card Style */
+  .card {
+    background-color: rgba(200, 198, 198, 0.738);
+    border-radius: 16px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+    padding: 1.5rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  
+  .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  }
+  
+  .card h3 {
+    margin: 0 0 0.5rem;
+    color: #1f2937;
+    font-size: 1.3rem;
+  }
+  
+  .card p {
+    margin: 0.4rem 0;
+    color: #374151;
+    font-size: 1rem;
+    line-height: 1.4;
+  }
+  
+  /* Button Styling */
+  .card button {
+    margin-top: 1rem;
+    background-color: #3b82f6;
+    color: white;
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+  }
+  
+  .card button:hover {
+    background-color: #2563eb;
+  }
+  

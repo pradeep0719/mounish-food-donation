@@ -1,0 +1,121 @@
+/* Background for view-requests page */
+body.view-requests-page {
+    position: relative;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #111827;
+    overflow-x: hidden;
+  }
+  
+  body.view-requests-page::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-image: url('https://images.unsplash.com/photo-1512621776951-a57141f2eefd?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+    background-size: cover;
+    background-position: center;
+    filter: brightness(0.4);
+    z-index: -1;
+  }
+  
+  /* Header and Nav */
+  header {
+    background-color: rgba(31, 41, 55, 0.85); /* semi-transparent */
+    padding: 1rem 2rem;
+  }
+  
+  nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 90px;
+    flex-wrap: wrap;
+  }
+  
+  nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.05rem;
+    padding: 0.4rem 0.8rem;
+    border-radius: 8px;
+    transition: background-color 0.3s, color 0.3s;
+  }
+  
+  nav a:hover,
+  nav a.active {
+    background-color: #3b82f6;
+    color: white;
+  }
+  
+  /* Page Title */
+  main h1 {
+    text-align: center;
+    margin-top: 1.5rem;
+    font-size: 2.2rem;
+    color: #ffffff;
+  }
+  
+  /* Filter Controls */
+  .filter-controls {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin: 1.5rem auto;
+    flex-wrap: wrap;
+    max-width: 800px;
+  }
+  
+  .search-input,
+  .filter-select {
+    padding: 0.6rem 1rem;
+    border: 1px solid #d1d5db;
+    border-radius: 10px;
+    font-size: 1rem;
+    outline: none;
+  }
+  
+  /* Request Cards */
+  .card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.5rem;
+    padding: 2rem;
+    max-width: 1200px;
+    margin: auto;
+  }
+  
+  .card {
+    background-color: rgba(232, 234, 227, 0.662);
+    border-radius: 16px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+    padding: 1.5rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  
+  .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  }
+  
+  .card p {
+    margin: 0.4rem 0;
+    color: #374151;
+    font-size: 1rem;
+    line-height: 1.4;
+  }
+  
+  .card p strong {
+    color: #1f2937;
+  }
+  
+  /* Remove underline from all links globally */
+  a {
+    text-decoration: none;
+  }
+  

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Request Food</title>
+  <link rel="stylesheet" href="style7.css" />
+</head>
+<body>
+  <div class="overlay"></div>
+  <header>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="view_donations.html">View Donations</a>
+      <a href="view_requests.html">View Requests</a>
+      <a href="donate.html">Donate</a>
+      <a href="request.html">Request</a>
+      <a href="profile.html"> </a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Request Food</h1>
+    <div id="message" class="message-box"></div>
+    <form id="request-form" class="form-card">
+      <input type="text" id="food_type" placeholder="Food Type Needed" required />
+      <input type="text" id="quantity" placeholder="Quantity Needed" required />
+      <input type="text" id="location" placeholder="Your Location" required />
+      <input type="text" id="contact_info" placeholder="Contact Info" required />
+      <button type="submit" class="btn-primary">Submit Request</button>
+    </form>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+  <script src="app.js"></script>
+  <script>
+    requireAuth();
+    updateNav();
+    document.getElementById('request-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      postRequest();
+    });
+  </script>
+</body>
+</html>

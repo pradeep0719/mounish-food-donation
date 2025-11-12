@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>View Donations</title>
+  <link rel="stylesheet" href="styles2.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <body class="view-donations-page"></body>
+      <a href="index.html">Home</a>
+      <a href="view_donations.html" class="active">View Donations</a>
+      <a href="view_requests.html">View Requests</a>
+      <a href="donate.html">Donate</a>
+      <a href="request.html">Request</a>
+      <a href="profile.html" </a>
+    </nav>
+  </header>
+  <main>
+    <h1>Available Donations</h1>
+    <div class="filter-controls">
+      <input type="text" id="search" placeholder="Search donations..." class="search-input">
+      <select id="location-filter" class="filter-select">
+        <option value="">All Locations</option>
+      </select>
+    </div>
+    <div id="donations-list" class="card-grid"></div>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+  <script src="app.js"></script>
+  <script>
+    updateNav();
+    loadDonations();
+  </script>
+</body>
+</html>

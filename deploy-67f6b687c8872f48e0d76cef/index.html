@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Home - Food Donation Platform</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <!-- Background Video -->
+  <video autoplay muted loop class="video-background">
+    <source src="foodbridge-hero-bg-1.mp4" type="video/mp4">
+  </video>
+
+  <!-- Particle Background -->
+  <div id="tsparticles"></div>
+
+  <!-- Navigation -->
+  <header>
+    <nav>
+      <a href="index.html">🏠 Home</a>
+      <a href="view_donations.html">🎁 View Donations</a>
+      <a href="view_requests.html">📥 View Requests</a>
+      <a href="donate.html">🍲 Donate</a>
+      <a href="request.html">🙏 Request</a>
+      <a href="login.html">👤 Profile</a>
+    </nav>
+  </header>
+
+  <!-- Main Box -->
+  <main>
+    <div class="main-box">
+      <h1>Welcome to the Food Donation Platform</h1>
+      <p class="subtitle">Connecting surplus food with those in need</p>
+
+      <a href="donate.html" class="square-btn btn-primary">Donate Now</a>
+      <a href="request.html" class="square-btn btn-secondary">Request Food</a>
+      <a href="view_donations.html" class="square-btn btn-tertiary">View Available Donations</a>
+    </div>
+  </main>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js"></script>
+  <script>
+    if (typeof updateNav === "function") updateNav();
+
+    tsParticles.load("tsparticles", {
+      particles: {
+        number: { value: 50 },
+        size: { value: 3 },
+        color: { value: "#ffffff" },
+        links: { enable: true, color: "#ffffff" },
+        move: { enable: true, speed: 1.5 }
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,134 @@
+/* General Styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #fff;
+    background-color: #111;
+  }
+  
+  /* Background for Profile Page */
+  .profile-page::before {
+    content: '';
+    background-image: url('https://images.unsplash.com/photo-1490645935967-10de6ba17061?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+    background-size: cover;
+    background-position: center;
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    opacity: 1; /* Removed tint by setting full opacity */
+    z-index: -1;
+  }
+  
+  /* Header and Navigation */
+  header {
+    background-color: rgba(0, 0, 0, 0.8);
+    padding: 1rem 2rem;
+  }
+  
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 80px;
+    justify-content: center;
+  }
+  
+  nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 0.5rem 1rem;
+    border-radius: 10px;
+    transition: background 0.3s;
+  }
+  
+  
+  
+  /* Main Content */
+  main {
+    padding: 2rem;
+    text-align: center;
+  }
+  
+  h1, h2 {
+    color: #0aee4b;
+    background-color: rgba(0, 0, 0, 0.8);
+  }
+  
+  /* Profile Info */
+  .profile-info {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+    margin: 2rem auto;
+    flex-wrap: wrap;
+    background-color: rgba(0, 0, 0, 0.8);
+  }
+  
+  .profile-img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 3px solid #fff;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+  }
+  
+  .profile-card {
+    background-color: rgba(255, 255, 255, 0.25); /* Lightened */
+    padding: 1rem 2rem;
+    border-radius: 15px;
+    color: #fff;
+    font-size: 1rem;
+    max-width: 300px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+  }
+  
+  /* Sections */
+  .section-container {
+    margin-top: 2.5rem;
+  }
+  
+  .card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+    padding: 1rem;
+  }
+  
+  /* Card Style */
+  .card {
+    background-color: rgba(0, 0, 0, 0.462);; /* Lightened box background */
+    padding: 1.2rem;
+    border-radius: 20px;
+    color: #fff;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.25);
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  
+  .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+  }
+  
+  .card p {
+    margin: 0.3rem 0;
+    font-size: 0.95rem;
+  }
+  
+  /* Mark as Claimed Button */
+  .card button {
+    margin-top: 1rem;
+    background-color: #3b82f6;
+    color: white;
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+  }
+  
+  .card button:hover {
+    background-color: #2563eb;
+  }
+  

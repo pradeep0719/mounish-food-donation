@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login / Signup</title>
+  <link rel="stylesheet" href="style5.css">
+</head>
+<body>
+  <video autoplay muted loop id="bg-video">
+    <source src="your-video.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+
+  <!-- Navigation -->
+  <header class="nav-header">
+    <nav class="navbar">
+      <a href="index.html">Home</a>
+      <a href="view_donations.html">View Donations</a>
+      <a href="view_requests.html">View Requests</a>
+      <a href="donate.html">Donate</a>
+      <a href="request.html">Request</a>
+    </nav>
+  </header>
+
+  <main class="form-wrapper">
+    <h1>Welcome Back!</h1>
+    
+    <div id="message" class="message-box"></div>
+
+    <div class="form-container" id="login-card">
+      <h2>Login</h2>
+      <form id="login-form">
+        <input type="email" id="login-email" placeholder="Email" required>
+        <input type="password" id="login-password" placeholder="Password" required>
+        <button class="btn btn-primary" type="submit">Login</button>
+      </form>
+      <p class="toggle-link" onclick="showSignup()">Don't have an account? Sign up</p>
+    </div>
+
+    <div class="form-container" id="signup-card">
+      <h2>Sign Up</h2>
+      <form id="signup-form">
+        <input type="text" id="signup-name" placeholder="Name" required>
+        <input type="email" id="signup-email" placeholder="Email" required>
+        <input type="password" id="signup-password" placeholder="Password" required>
+        <button class="btn btn-primary" type="submit">Create Account</button>
+      </form>
+      <p class="toggle-link" onclick="showLogin()">Already have an account? Login</p>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="app.js"></script>
+  <script>
+    updateNav();
+
+    document.getElementById('login-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      signIn();
+    });
+
+    document.getElementById('signup-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      signUp();
+    });
+
+    function showSignup() {
+      document.getElementById('signup-card').style.display = 'block';
+      document.getElementById('login-card').style.display = 'none';
+    }
+
+    function showLogin() {
+      document.getElementById('signup-card').style.display = 'none';
+      document.getElementById('login-card').style.display = 'block';
+    }
+  </script>
+</body>
+</html>
